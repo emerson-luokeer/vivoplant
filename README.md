@@ -2,6 +2,8 @@
 
 **One construction, four skills, one package — the complete set: CodeLine (programming), VivoMap (the living map), DataKeep (back-end) and GlassData (front-end), built together, checked against each other, delivered as one product.**
 
+**Get the complete edition on Agensi:** [https://agensi.io/skills/vivoplant](https://agensi.io/skills/vivoplant)
+
 ## In plain words
 
 Most applications built with an AI agent fail from the inside — and they fail at the seams: the screen draws states nobody promised, the server forgets a rule the button hid, a number goes stale wearing a fresh face. Each of the four skills in this family holds one stretch of a construction. VivoPlant is what happens when the four stretches are mounted as one: every contract a skill declares has its other end inside the same package, indexed in a **contracts map** that shows who hands what to whom — and the living map keeps the whole construction visible while it happens.
@@ -33,10 +35,10 @@ Bought separately, you also buy the seams between them. VivoPlant is the constru
 
 Each skill is also sold separately, and each has its own showcase on GitHub:
 
-- **CodeLine** — programming, the machinery of the application. (repository: [emerson-luokeer/codeline](https://github.com/emerson-luokeer/codeline) on GitHub · on Agensi as *CodeLine*)
-- **VivoMap** — the living map that links the construction's decisions, screens, and functions. (repository: [emerson-luokeer/vivomap](https://github.com/emerson-luokeer/vivomap) on GitHub · on Agensi as *VivoMap*)
-- **DataKeep** — back-end: where data lives with guarantees, and through which everything goes live. (repository: [emerson-luokeer/datakeep](https://github.com/emerson-luokeer/datakeep) on GitHub · on Agensi as *DataKeep*)
-- **GlassData** — front-end: the interface — whole websites that present data, with tables, charts, and panels as the core. (repository: [emerson-luokeer/glassdata](https://github.com/emerson-luokeer/glassdata) on GitHub · on Agensi as *GlassData*)
+- **CodeLine** — programming, the machinery of the application. (repository: [emerson-luokeer/codeline](https://github.com/emerson-luokeer/codeline) on GitHub · [CodeLine on Agensi](https://agensi.io/skills/codeline))
+- **VivoMap** — the living map that links the construction's decisions, screens, and functions. (repository: [emerson-luokeer/vivomap](https://github.com/emerson-luokeer/vivomap) on GitHub · [VivoMap on Agensi](https://agensi.io/skills/vivomap))
+- **DataKeep** — back-end: where data lives with guarantees, and through which everything goes live. (repository: [emerson-luokeer/datakeep](https://github.com/emerson-luokeer/datakeep) on GitHub · [DataKeep on Agensi](https://agensi.io/skills/datakeep))
+- **GlassData** — front-end: the interface — whole websites that present data, with tables, charts, and panels as the core. (repository: [emerson-luokeer/glassdata](https://github.com/emerson-luokeer/glassdata) on GitHub · [GlassData on Agensi](https://agensi.io/skills/glassdata))
 
 The plant is the whole construction; the parts are there when a part is what you need.
 
