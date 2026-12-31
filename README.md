@@ -4,6 +4,8 @@
 
 **Get the complete edition on Agensi:** [https://agensi.io/skills/vivoplant](https://agensi.io/skills/vivoplant)
 
+_Updated — package update._
+
 ## In plain words
 
 Most applications built with an AI agent fail from the inside — and they fail at the seams: the screen draws states nobody promised, the server forgets a rule the button hid, a number goes stale wearing a fresh face. Each of the four skills in this family holds one stretch of a construction. VivoPlant is what happens when the four stretches are mounted as one: every contract a skill declares has its other end inside the same package, indexed in a **contracts map** that shows who hands what to whom — and the living map keeps the whole construction visible while it happens.
